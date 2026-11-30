@@ -1,0 +1,544 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><div id="myscoll"></div><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>面试官的问题太长，记不住怎么更好回答 | chagumu's blog</title><meta name="keywords" content="Java,MySQL,算法,代码,博客,Butterfly,Hexo,chagumu's blog"><meta name="author" content="chagumu's blog"><meta name="copyright" content="chagumu's blog"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#FFFFFF"><meta name="description" content="面试准备时，我们经常会遇到一种很奇怪的情况：明明一个知识点已经复习过很多次，看到面试题也能回答出来，可一到真正的面试现场，面试官连续问了几十秒，脑子就开始混乱。 比如，面试官突然抛出这样一个问题： 你在做 Agent 开发的时候，提示词模板是怎么搭建的？上下文工程有没有什么实际经验？比如有没有通过">
+<meta property="og:type" content="article">
+<meta property="og:title" content="面试官的问题太长，记不住怎么更好回答">
+<meta property="og:url" content="https://chagumu.site/posts/1806ba0b.html">
+<meta property="og:site_name" content="chagumu&#39;s blog">
+<meta property="og:description" content="面试准备时，我们经常会遇到一种很奇怪的情况：明明一个知识点已经复习过很多次，看到面试题也能回答出来，可一到真正的面试现场，面试官连续问了几十秒，脑子就开始混乱。 比如，面试官突然抛出这样一个问题： 你在做 Agent 开发的时候，提示词模板是怎么搭建的？上下文工程有没有什么实际经验？比如有没有通过">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://chagumu.site/assets/avatar.webp">
+<meta property="article:published_time" content="2026-11-20T08:30:00.000Z">
+<meta property="article:modified_time" content="2026-11-20T08:30:00.000Z">
+<meta property="article:author" content="chagumu&#39;s blog">
+<meta property="article:tag" content="Java,MySQL,算法,代码,博客,Butterfly,Hexo,chagumu&#39;s blog">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://chagumu.site/assets/avatar.webp"><link rel="shortcut icon" href="/favicon.ico"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><link rel="canonical" href="https://chagumu.site/posts/1806ba0b"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="/vendor/fancybox/fancybox.css" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"/search.xml","preload":true,"languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: undefined,
+  noticeOutdate: {"limitDay":365,"position":"top","messagePrev":"It has been","messageNext":"days since the last update, the content of the article may be outdated."},
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":false,"highlightHeightLimit":230},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: true,
+    post: true
+  },
+  runtime: '',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: undefined,
+  source: {
+    justifiedGallery: {
+      js: 'https://cdnjs.cloudflare.com/ajax/libs/flickr-justified-gallery/2.1.2/fjGallery.min.js',
+      css: 'https://cdnjs.cloudflare.com/ajax/libs/flickr-justified-gallery/2.1.2/fjGallery.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isAnchor: false
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '面试官的问题太长，记不住怎么更好回答',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-11-20 16:30:00'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#17191F')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#FFFFFF')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const detectApple = () => {
+      if(/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)){
+        document.documentElement.classList.add('apple')
+      }
+    }
+    detectApple()
+    })(window)</script><link rel="stylesheet" href="/css/custom.css"><link rel="stylesheet" href="/css/minimal.css?v=20261121-1"><script src="https://cdn.jsdelivr.net/npm/echarts@6/dist/echarts.min.js"></script><svg aria-hidden="true" style="position:absolute; overflow:hidden; width:0; height:0"><symbol id="icon-sun" viewBox="0 0 1024 1024"><path d="M960 512l-128 128v192h-192l-128 128-128-128H192v-192l-128-128 128-128V192h192l128-128 128 128h192v192z" fill="#FFD878" p-id="8420"></path><path d="M736 512a224 224 0 1 0-448 0 224 224 0 1 0 448 0z" fill="#FFE4A9" p-id="8421"></path><path d="M512 109.248L626.752 224H800v173.248L914.752 512 800 626.752V800h-173.248L512 914.752 397.248 800H224v-173.248L109.248 512 224 397.248V224h173.248L512 109.248M512 64l-128 128H192v192l-128 128 128 128v192h192l128 128 128-128h192v-192l128-128-128-128V192h-192l-128-128z" fill="#4D5152" p-id="8422"></path><path d="M512 320c105.888 0 192 86.112 192 192s-86.112 192-192 192-192-86.112-192-192 86.112-192 192-192m0-32a224 224 0 1 0 0 448 224 224 0 0 0 0-448z" fill="#4D5152" p-id="8423"></path></symbol><symbol id="icon-moon" viewBox="0 0 1024 1024"><path d="M611.370667 167.082667a445.013333 445.013333 0 0 1-38.4 161.834666 477.824 477.824 0 0 1-244.736 244.394667 445.141333 445.141333 0 0 1-161.109334 38.058667 85.077333 85.077333 0 0 0-65.066666 135.722666A462.08 462.08 0 1 0 747.093333 102.058667a85.077333 85.077333 0 0 0-135.722666 65.024z" fill="#FFB531" p-id="11345"></path><path d="M329.728 274.133333l35.157333-35.157333a21.333333 21.333333 0 1 0-30.165333-30.165333l-35.157333 35.157333-35.114667-35.157333a21.333333 21.333333 0 0 0-30.165333 30.165333l35.114666 35.157333-35.114666 35.157334a21.333333 21.333333 0 1 0 30.165333 30.165333l35.114667-35.157333 35.157333 35.157333a21.333333 21.333333 0 1 0 30.165333-30.165333z" fill="#030835" p-id="11346"></path></symbol></svg><!-- hexo injector head_end start --><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/font-awesome-animation.min.css" media="defer" onload="this.media='all'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/tag_plugins.css" media="defer" onload="this.media='all'"><script src="https://npm.elemecdn.com/hexo-butterfly-tag-plugins-plus@latest/lib/assets/carousel-touch.js"></script><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/animate.min.css" media="print" onload="this.media='screen'"><link rel="stylesheet" href="https://npm.elemecdn.com/hexo-filter-gitcalendar/lib/gitcalendar.css" media="print" onload="this.media='all'"><!-- hexo injector head_end end --><meta name="generator" content="Hexo 6.3.0"><link rel="alternate" href="/atom.xml" title="chagumu's blog" type="application/atom+xml">
+</head><body><div id="web_bg"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img is-center"><img src="/assets/avatar.webp" onerror="onerror=null;src='/assets/r1.jpg'" alt="avatar"/></div><div class="sidebar-site-data site-data is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">23</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">25</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">14</div></a></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/archives/"><span class="menu_word" style="font-size:17px"> 文章</span></a></div><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/posts/e48005e0.html"><span class="menu_word" style="font-size:17px"> 专题</span></a></div><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/about/"><span class="menu_word" style="font-size:17px"> 关于</span></a></div><div class="menus_item"><a class="site-page group faa-parent animated-hover" href="javascript:void(0);"><span class="menu_word" style="font-size:17px"> 更多</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/categories/"><span class="menu_word" style="font-size:17px"> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/friends/"><span class="menu_word" style="font-size:17px"> 友链</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><span class="menu_word" style="font-size:17px"> 留言</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/java/core/"><span class="menu_word" style="font-size:17px"> Java资料</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/ai/path/"><span class="menu_word" style="font-size:17px"> 大模型资料</span></a></li><li><a class="site-page child faa-parent animated-hover" target="_blank" rel="noopener" href="https://www.travellings.cn/go.html"><span class="menu_word" style="font-size:17px"> 开往</span></a></li></ul></div></div></div></div><div class="post" id="body-wrap"><header class="not-top-img" id="page-header"><nav id="nav" aria-label="主导航"><span id="blog_name"><a id="site-name" href="/"><img class="minimal-brand-icon" src="/assets/brand-icon.png" alt="" width="28" height="28"/><span>chagumu's blog</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/archives/"><span class="menu_word" style="font-size:17px"> 文章</span></a></div><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/posts/e48005e0.html"><span class="menu_word" style="font-size:17px"> 专题</span></a></div><div class="menus_item"><a class="site-page faa-parent animated-hover" href="/about/"><span class="menu_word" style="font-size:17px"> 关于</span></a></div><div class="menus_item"><a class="site-page group faa-parent animated-hover" href="javascript:void(0);"><span class="menu_word" style="font-size:17px"> 更多</span><i class="fas fa-chevron-down"></i></a><ul class="menus_item_child"><li><a class="site-page child faa-parent animated-hover" href="/categories/"><span class="menu_word" style="font-size:17px"> 分类</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/tags/"><span class="menu_word" style="font-size:17px"> 标签</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/friends/"><span class="menu_word" style="font-size:17px"> 友链</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/comments/"><span class="menu_word" style="font-size:17px"> 留言</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/java/core/"><span class="menu_word" style="font-size:17px"> Java资料</span></a></li><li><a class="site-page child faa-parent animated-hover" href="/ai/path/"><span class="menu_word" style="font-size:17px"> 大模型资料</span></a></li><li><a class="site-page child faa-parent animated-hover" target="_blank" rel="noopener" href="https://www.travellings.cn/go.html"><span class="menu_word" style="font-size:17px"> 开往</span></a></li></ul></div></div><div id="nav-right"><div id="search-button"><button class="search" type="button" aria-label="搜索文章"><i class="fas fa-search" aria-hidden="true"></i><span>搜索</span></button></div><button id="nightmode-button" type="button" aria-label="切换深色模式" title="切换深色模式"><i class="fas fa-moon" aria-hidden="true"></i></button><div id="toggle-menu"><button type="button" aria-label="打开导航菜单"><i class="fas fa-bars fa-fw" aria-hidden="true"></i></button></div></div></div></nav></header><main class="layout" id="content-inner"><div class="post-article-grid"><aside class="knowledge-post-sidebar" data-knowledge-sidebar aria-label="文章分类导航"><button class="knowledge-post-sidebar__close" type="button" aria-label="关闭知识库侧边栏" title="收起导航" data-knowledge-sidebar-close><span class="knowledge-post-sidebar__toggle-icon" aria-hidden="true"></span></button><div class="knowledge-post-sidebar__brand"><span class="knowledge-post-sidebar__mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h5a4 4 0 0 1 3 1.3 4 4 0 0 1 3-1.3h5v14h-5a4 4 0 0 0-3 1.3 4 4 0 0 0-3-1.3H4zM12 6v14M7 9h2m6 0h2M7 12h2m6 0h2"></path></svg></span><span>文章导航</span></div><div class="minimal-topic-tree"><details class="minimal-tree-branch"><summary><span>agent</span><span class="minimal-tree-count">15</span></summary><div class="minimal-tree-children"><details class="minimal-tree-branch"><summary><span>Agent工程</span><span class="minimal-tree-count">3</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="Agent工程文章"><a href="/posts/3be80767.html" title="从 LLM 到 RAG 再到 Agent：技术演进路径">从 LLM 到 RAG 再到 Agent：技术演进路径</a><a href="/posts/b62370ab.html" title="AI Agent 开发的工业化道路：Harness 架构深度解析">AI Agent 开发的工业化道路：Harness 架构深度解析</a><a href="/posts/e5624828.html" title="从传统后端到 Agent Infra：传统软件工程与智能体工程如何融合">从传统后端到 Agent Infra：传统软件工程与智能体工程如何融合</a></nav></div></details><details class="minimal-tree-branch"><summary><span>AI</span><span class="minimal-tree-count">2</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="AI文章"><a href="/posts/6f806656.html" title="AI 产业的价值究竟从哪里来，可能往哪去">AI 产业的价值究竟从哪里来，可能往哪去</a><a href="/posts/36aa99ac.html" title="AI 时代，角色正在模糊化的思考">AI 时代，角色正在模糊化的思考</a></nav></div></details><details class="minimal-tree-branch"><summary><span>大模型基础</span><span class="minimal-tree-count">5</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="大模型基础文章"><a href="/posts/afd39a7c.html" title="MCP的理解">MCP的理解</a><a href="/posts/e48005e0.html" title="大模型学习基础概念">大模型学习基础概念</a><a href="/posts/73f49caa.html" title="langchain中的chain到底是什么">langchain中的chain到底是什么</a><a href="/posts/b43bf9d3.html" title="RAG中的Indexing全解析">RAG中的Indexing全解析</a><a href="/posts/97b99e75.html" title="多模态AI完全指南">多模态AI完全指南</a></nav></div></details><details class="minimal-tree-branch"><summary><span>大模型学习基础概念</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="大模型学习基础概念文章"><a href="/posts/39d1f959.html" title="面试被问：MCP 调用和本地 CLI 调用有什么区别？">面试被问：MCP 调用和本地 CLI 调用有什么区别？</a></nav></div></details><details class="minimal-tree-branch"><summary><span>模型优化</span><span class="minimal-tree-count">3</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="模型优化文章"><a href="/posts/d84e566c.html" title="LLM的“小bug”：聊聊幻觉是什么，以及如何有效规避免">LLM的“小bug”：聊聊幻觉是什么，以及如何有效规避免</a><a href="/posts/f15d659f.html" title="LLM的另一个硬伤：知识过时">LLM的另一个硬伤：知识过时</a><a href="/posts/72c7d7d8.html" title="微调——顾名思义">微调——顾名思义</a></nav></div></details></div></details><details class="minimal-tree-branch"><summary><span>Java</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><details class="minimal-tree-branch"><summary><span>集合框架</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="集合框架文章"><a href="/posts/e48005df.html" title="Haspmap扩容原理剖析">Haspmap扩容原理剖析</a></nav></div></details></div></details><details class="minimal-tree-branch"><summary><span>个人学习过程</span><span class="minimal-tree-count">2</span></summary><div class="minimal-tree-children"><details class="minimal-tree-branch"><summary><span>学习</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="学习文章"><a href="/posts/e7ad52ca.html" title="关于个人学习能力的思考">关于个人学习能力的思考</a></nav></div></details><details class="minimal-tree-branch"><summary><span>表达</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="表达文章"><a href="/posts/e4901b2a.html" title="关于个人表达能力的思考">关于个人表达能力的思考</a></nav></div></details></div></details><details class="minimal-tree-branch"><summary><span>开发</span><span class="minimal-tree-count">2</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="开发文章"><a href="/posts/6b81ebe2.html" title="从需求到上线：一篇读懂企业研发团队的完整开发工作流">从需求到上线：一篇读懂企业研发团队的完整开发工作流</a><a href="/posts/7a5ed37e.html" title="个人写代码快了，团队交付为什么还是慢？">个人写代码快了，团队交付为什么还是慢？</a></nav></div></details><details class="minimal-tree-branch"><summary><span>文档</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="文档文章"><a href="/posts/a6afa1c7.html" title="关于文档的整理如何让自己快速记忆">关于文档的整理如何让自己快速记忆</a></nav></div></details><details class="minimal-tree-branch" open><summary><span>面试</span><span class="minimal-tree-count">1</span></summary><div class="minimal-tree-children"><nav class="knowledge-post-sidebar__links" aria-label="面试文章"><a class="is-current" aria-current="page" href="/posts/1806ba0b.html" title="面试官的问题太长，记不住怎么更好回答">面试官的问题太长，记不住怎么更好回答</a></nav></div></details></div><a class="minimal-tree-all" href="/categories/">查看全部分类 →</a></aside><button class="knowledge-post-sidebar__reopen" type="button" aria-label="打开知识库侧边栏" title="打开文章导航" data-knowledge-sidebar-open><span class="knowledge-post-sidebar__toggle-icon" aria-hidden="true"></span><span class="minimal-series-label">文章导航</span></button><div class="post-main-panel"><div id="post"><div id="post-info"><h1 class="post-title">面试官的问题太长，记不住怎么更好回答</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><svg class="meta_icon post-meta-icon" style="width:30px;height:30px;position:relative;top:10px"><use xlink:href="#icon-rili"></use></svg><span class="post-meta-label">发表于 </span><time class="post-meta-date-created" datetime="2026-11-20T08:30:00.000Z" title="发表于 2026-11-20 16:30:00">2026-11-20</time><span class="post-meta-separator">|</span><svg class="meta_icon post-meta-icon" style="width:18px;height:18px;position:relative;top:5px"><use xlink:href="#icon-gengxin1"></use></svg><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-11-20T08:30:00.000Z" title="更新于 2026-11-20 16:30:00">2026-11-20</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><svg class="meta_icon post-meta-icon" style="width:18px;height:18px;position:relative;top:5px"><use xlink:href="#icon-biaoqian"></use></svg><a class="post-meta-categories" href="/categories/%E9%9D%A2%E8%AF%95/">面试</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-wordcount"><svg class="meta_icon post-meta-icon" style="width:25px;height:25px;position:relative;top:8px"><use xlink:href="#icon-charuword"></use></svg><span class="post-meta-label">字数总计:</span><span class="word-count">4804</span><span class="post-meta-separator">|</span><svg class="meta_icon post-meta-icon" style="width:20px;height:20px;position:relative;top:5px"><use xlink:href="#icon-shizhong"></use></svg><span class="post-meta-label">阅读时长:</span><span>14分钟</span></span><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="面试官的问题太长，记不住怎么更好回答"><svg class="meta_icon post-meta-icon" style="width:25px;height:25px;position:relative;top:5px"><use xlink:href="#icon-eye"></use></svg><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"><i class="fa-solid fa-spinner fa-spin"></i></span></span><span class="post-meta-separator">|</span><span class="post-meta-commentcount"><svg class="meta_icon post-meta-icon" style="width:22px;height:22px;position:relative;top:6px"><use xlink:href="#icon-pinglun1"></use></svg><span class="post-meta-label">评论数:</span><a href="/posts/1806ba0b.html#post-comment"><span id="twikoo-count"><i class="fa-solid fa-spinner fa-spin"></i></span></a></span></div></div></div><article class="post-content" id="article-container"><p>面试准备时，我们经常会遇到一种很奇怪的情况：明明一个知识点已经复习过很多次，看到面试题也能回答出来，可一到真正的面试现场，面试官连续问了几十秒，脑子就开始混乱。</p>
+<p>比如，面试官突然抛出这样一个问题：</p>
+<blockquote>
+<p>你在做 Agent 开发的时候，提示词模板是怎么搭建的？上下文工程有没有什么实际经验？比如有没有通过 TODO List 这种结构化约束来管理任务？你觉得这种方式为什么能够让模型更加聚焦？</p>
+</blockquote>
+<p>听到前半段，我们可能已经开始思考 Prompt 的设计方式了。结果面试官后面又接着问上下文工程、TODO List、模型聚焦原理。等他终于说完，我们反而忘记了最开始的问题。</p>
+<p>更尴尬的是，这些知识点其实都懂。如果把问题分别写在纸上，我们可能每一道都能回答。</p>
+<p>问题究竟出在哪里？</p>
+<p><strong>我们往往把面试看成了知识问答，却忽略了听题、提炼信息和组织表达本身也是需要训练的能力。</strong></p>
+<p>这篇文章就从长问题为什么难回答开始，介绍一套可以直接练习的方法，包括如何拆解面试官的问题、如何组织回答，以及如何借助 AI 进行模拟训练。</p>
+<h2 id="一、为什么面试官的问题一长，我们就容易卡住">一、为什么面试官的问题一长，我们就容易卡住</h2>
+<h3 id="1-1-工作记忆需要同时处理太多信息">1.1 工作记忆需要同时处理太多信息</h3>
+<p>人在听别人说话时，需要暂时保存听到的信息，同时理解这些信息之间的关系。</p>
+<p>这依赖工作记忆，而工作记忆的容量有限。</p>
+<p>尤其是技术面试，我们听到一个专业术语后，可能会下意识地开始搜索相关知识。例如听到 Redis，脑子里就出现缓存、持久化、数据结构等内容。</p>
+<p>但面试官还在继续提问，这时我们既要理解新的信息，又要记住之前的问题，还要提前组织答案，认知负担就会迅速增加。</p>
+<p>所以，改善这种情况的第一步，是减少需要记忆的信息量。</p>
+<p><strong>我们需要记住问题的结构，而非问题的每一句原话。</strong></p>
+<h3 id="1-2-面试官经常把多个考点放进一个问题">1.2 面试官经常把多个考点放进一个问题</h3>
+<p>很多长问题本质上是多个子问题的组合。</p>
+<p>例如：</p>
+<blockquote>
+<p>Agent 执行时间比较长，如果用户退出平台或者网络中断，如何保证任务能够恢复？如果服务端也崩溃了怎么办？恢复后又怎么避免工具被重复调用？</p>
+</blockquote>
+<p>实际上可以拆成三个问题：</p>
+<ol>
+<li>用户退出后，任务如何继续执行？</li>
+<li>服务端崩溃后，任务如何恢复？</li>
+<li>恢复过程中，如何防止重复执行？</li>
+</ol>
+<p>这三个问题有共同的技术主线：Agent 长任务可靠性。</p>
+<p>提取出主线之后，我们只需要记住三个关键词：<strong>异步执行、Checkpoint、幂等机制。</strong></p>
+<p>这样，一道原本很长的题目，就变成了一套可以展开的回答结构。</p>
+<h2 id="二、第一步：听题时提取关键词，而不是记完整句子">二、第一步：听题时提取关键词，而不是记完整句子</h2>
+<p>我建议采用一个简单的方法：<strong>名词定位领域，动词识别考点，追问词判断深度。</strong></p>
+<p>例如刚才的 Prompt 长问题，可以拆成下面几部分。</p>
+<table>
+<thead>
+<tr>
+<th>听到的信息</th>
+<th>提取关键词</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>提示词模板怎么搭</td>
+<td>Prompt 设计</td>
+<td>考察方案</td>
+</tr>
+<tr>
+<td>上下文工程有哪些经验</td>
+<td>Context 实践</td>
+<td>考察经历</td>
+</tr>
+<tr>
+<td>有没有做 TODO List</td>
+<td>结构化约束</td>
+<td>考察实现</td>
+</tr>
+<tr>
+<td>为什么模型更聚焦</td>
+<td>作用原理</td>
+<td>考察理解</td>
+</tr>
+</tbody>
+</table>
+<p>这时我们可以进一步把四个考点合并为一条主线：</p>
+<p><strong>Prompt 设计 → Context 管理 → TODO 约束 → 实际效果</strong></p>
+<p>有了这条主线，即使忘记面试官的原话，也能覆盖大部分关键问题。</p>
+<h3 id="2-1-听题时只需要做两次判断">2.1 听题时只需要做两次判断</h3>
+<p>第一次判断是：面试官究竟在问什么主题？</p>
+<p>例如听到 Prompt、Context、TODO，马上可以确定主题是 Agent 的上下文与执行控制。</p>
+<p>第二次判断是：面试官希望我们提供哪类回答？</p>
+<p>如果问“怎么搭”，重点是设计方案；如果问“有没有做过”，重点是真实经历；如果问“为什么”，重点是技术原理。</p>
+<p>注意，“怎么做”和“为什么有效”往往需要不同的回答内容。只讲实现步骤，可能遗漏原理；只讲原理，也可能无法证明自己真正实践过。</p>
+<h3 id="2-2-实操练习一：30-秒拆解长问题">2.2 实操练习一：30 秒拆解长问题</h3>
+<p>准备 10 道比较长的技术面试题，每道题按照下面的步骤练习：</p>
+<ol>
+<li>使用手机录音或 AI 语音功能朗读问题，不提前看文字。</li>
+<li>听完后用 5 秒钟回忆问题的主题。</li>
+<li>提取 3～5 个关键词。</li>
+<li>用一句话概括面试官真正想了解的内容。</li>
+<li>对照原问题，检查遗漏了哪些考点。</li>
+</ol>
+<p>例如：</p>
+<p>原问题：你在 Agent 开发中如何处理 MCP、Skill 和 Tool 的上下文组装？当工具越来越多时，如何平衡功能完整性和 Token 占用？有没有实际优化经验？</p>
+<p>提取结果：</p>
+<ul>
+<li>主题：Agent 上下文工程。</li>
+<li>关键词：能力组装、动态加载、Token 预算、优化效果。</li>
+<li>核心问题：如何在保留 Agent 能力的情况下减少上下文开销？</li>
+</ul>
+<p><strong>练习目标是听完一道长问题后，能够迅速概括出它的核心考点。</strong></p>
+<h2 id="三、第二步：建立四种通用回答框架">三、第二步：建立四种通用回答框架</h2>
+<p>仅仅听懂问题还不够，我们还需要知道应该按照什么顺序回答。</p>
+<p>我建议将大部分技术面试问题归纳为四种类型。</p>
+<p><img src="/assets/interview-long-questions/answer-framework.png" alt="image-20261120162110464"></p>
+<table>
+<thead>
+<tr>
+<th>问题类型</th>
+<th>回答框架</th>
+<th>记忆关键词</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>技术原理题</td>
+<td>是什么 → 为什么 → 怎么实现</td>
+<td>定义、原理、应用</td>
+</tr>
+<tr>
+<td>技术方案题</td>
+<td>问题 → 方案 → 关键细节</td>
+<td>痛点、设计、落地</td>
+</tr>
+<tr>
+<td>场景处理题</td>
+<td>判断 → 行动 → 结果</td>
+<td>分析、执行、验证</td>
+</tr>
+<tr>
+<td>方案比较题</td>
+<td>维度 → 对比 → 选择</td>
+<td>区别、优缺点、依据</td>
+</tr>
+</tbody>
+</table>
+<p>这四种框架的作用是降低组织语言的难度。遇到陌生问题时，我们可以先找到对应框架，再往里面填入技术知识。</p>
+<p>你可以基于这个框架，搭建一个专属于自己的的面试模版框架</p>
+<h3 id="3-1-技术原理题">3.1 技术原理题</h3>
+<p><strong>示例：Redis 为什么这么快？</strong></p>
+<p>按照定义、原理、应用展开。</p>
+<blockquote>
+<p>Redis 是一个以内存访问为主的键值数据库，常用于缓存、计数器等场景。它速度快主要有几个原因：首先数据主要在内存中操作，其次有高效的数据结构，再加上 IO 多路复用和高效的事件处理机制，减少了网络连接管理的开销。因此，在对访问延迟要求比较高的场景下，我们经常会使用 Redis。</p>
+</blockquote>
+<p>这道题只需要记住：内存、数据结构、IO 多路复用。</p>
+<h3 id="3-2-技术方案题">3.2 技术方案题</h3>
+<p><strong>示例：RAG 检索不准确怎么优化？</strong></p>
+<p>按照问题、方案、关键细节展开。</p>
+<blockquote>
+<p>我会先定位问题发生在哪个环节，比如是文档切分导致关键信息丢失，还是召回结果本身不相关。如果是召回问题，可以结合 BM25 和向量检索做混合检索，再通过 Reranker 优化排序。最后建立测试数据集，通过 Recall@K 等指标验证优化效果，避免仅凭主观感受判断检索质量。</p>
+</blockquote>
+<p>记住：定位、优化、评测。</p>
+<h3 id="3-3-场景处理题">3.3 场景处理题</h3>
+<p><strong>示例：线上接口突然变慢，你怎么排查？</strong></p>
+<p>按照判断、行动、结果展开。</p>
+<blockquote>
+<p>我会先确认是单个接口变慢还是整体服务异常，同时检查延迟指标和错误率。然后结合监控和链路追踪定位问题，重点排查慢 SQL、外部依赖、线程池和资源使用情况。定位原因后进行针对性处理，最后通过监控指标对比和回归测试验证效果。</p>
+</blockquote>
+<p>记住：定位范围、排查链路、验证恢复。</p>
+<h3 id="3-4-方案比较题">3.4 方案比较题</h3>
+<p><strong>示例：MCP 和 CLI 应该怎么选？</strong></p>
+<p>按照维度、对比、选择展开。</p>
+<blockquote>
+<p>我会从调用方式、复用性和维护成本三个维度考虑。MCP 提供标准化的能力接口，适合需要被多个 Agent 客户端复用的工具；CLI 更适合直接调用本地命令、脚本和开发工具。如果是多个 Agent 都需要使用的项目管理能力，我更倾向于封装 MCP；如果只是本地执行构建和测试，CLI 往往更直接。</p>
+</blockquote>
+<p>记住：调用方式、复用性、使用场景。</p>
+<p>不过，框架本身也需要灵活使用。有些问题同时涉及技术设计和实际经历，就需要组合多个框架，而不是机械套用其中一种。</p>
+<h2 id="四、第三步：面对包含多个考点的长问题，学会合并回答">四、第三步：面对包含多个考点的长问题，学会合并回答</h2>
+<p>回到文章开头的那道问题：</p>
+<blockquote>
+<p>提示词模板你是怎么搭的？上下文工程这块有哪些实际经验？比如有没有做过 TODO List 这种结构化约束，为什么它能让模型更聚焦？</p>
+</blockquote>
+<p>我们已经提取出四个关键词：</p>
+<p><strong>Prompt、Context、TODO、聚焦原理。</strong></p>
+<p>但回答时没有必要把四道子问题完全割裂。</p>
+<p>因为它们之间存在很自然的关系：</p>
+<p>Prompt 用来描述任务和约束；Context 用来组织执行需要的信息；TODO 用来管理多步骤任务的进度；最后通过执行状态和结果验证判断效果。</p>
+<p>可以这样组织回答：</p>
+<blockquote>
+<p>我会从提示词设计、上下文管理和结构化任务约束三个方面来讲。</p>
+<p>首先，提示词模板我会分成静态规则和动态内容。静态部分主要包括角色、任务目标、工具使用约束和输出要求；动态部分会根据当前任务注入历史摘要、用户输入和检索信息。</p>
+<p>其次，上下文工程方面，我比较关注信息的有效性。例如对历史对话做摘要，对工具返回结果进行裁剪，并根据任务按需加载 Skill 和 Tool，避免无关信息占用上下文。</p>
+<p>最后，对于 TODO List 这种结构化约束，我理解它的价值是把复杂目标拆成多个可管理的子任务，明确每一步的状态和完成条件。这样模型在执行时能够知道当前目标、已经完成的内容和下一步操作，降低任务遗漏与目标偏移的概率。</p>
+<p>整体来说，我会通过 Prompt 明确行为约束，通过 Context 提供有效信息，再通过 TODO 管理执行进度。</p>
+</blockquote>
+<p>这里给出的是一种组织语言的示范。真正面试时，“有没有做过”需要根据自己的项目经历回答。如果实际做过，可以补充具体实现与效果；如果只是研究过方案，就应该明确说明研究和实践的边界。</p>
+<p>这一点也提醒我们：<strong>框架负责组织答案，项目经历负责支撑答案。</strong></p>
+<h2 id="五、第四步：现场没听清，怎么向面试官确认">五、第四步：现场没听清，怎么向面试官确认</h2>
+<p>有时候，哪怕已经训练过，仍然可能遇到没有听清或者理解不完整的情况。</p>
+<p>这很正常，关键在于如何确认。</p>
+<h3 id="5-1-已经抓住主题，但不确定重点">5.1 已经抓住主题，但不确定重点</h3>
+<p>可以说：</p>
+<blockquote>
+<p>我理解您主要想了解的是 Prompt 设计和上下文工程的具体实践，我先从这两个方面展开，您看可以吗？</p>
+</blockquote>
+<p>这种方式相当于主动复述核心考点，也可以让面试官及时纠正理解偏差。</p>
+<h3 id="5-2-记住了前半段，忘记后半段">5.2 记住了前半段，忘记后半段</h3>
+<p>可以说：</p>
+<blockquote>
+<p>关于提示词模板和上下文管理，我可以先介绍一下。您最后提到的具体追问，方便我回答完这部分后再确认一下吗？</p>
+</blockquote>
+<p>这样可以先回答已经掌握的内容，同时避免遗漏其他考点。</p>
+<h3 id="5-3-某个专业术语没有听清">5.3 某个专业术语没有听清</h3>
+<p>可以针对性确认：</p>
+<blockquote>
+<p>您提到的 TODO List，是指 Agent 执行过程中维护任务状态的结构化列表吗？</p>
+</blockquote>
+<p>相比让面试官重复整段问题，针对某一个术语或者子问题进行确认，通常更高效。</p>
+<p>我们没有必要因为担心面试官的评价而强行回答一个自己没听清的问题。适当确认，本身也是沟通能力的一部分。</p>
+<h2 id="六、第五步：借助-AI-做一套真正能用的面试训练">六、第五步：借助 AI 做一套真正能用的面试训练</h2>
+<p>前面介绍的是方法，接下来可以把它变成一套日常练习流程。</p>
+<p>我们可以使用 ChatGPT、Claude 或其他支持语音对话的 AI，模拟真实面试官提问。</p>
+<p>我建议分成三个阶段，逐步提高难度。</p>
+<h3 id="6-1-第一阶段：只练听题和提取考点">6.1 第一阶段：只练听题和提取考点</h3>
+<p>这个阶段暂时不要求完整回答，目标是提高听题能力。</p>
+<p>可以直接给 AI 以下提示词：</p>
+<p><strong>提示词一：长问题拆解训练</strong></p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line">你现在是一名 Java 后端和 AI Agent 开发岗位的技术面试官。</span><br><span class="line"></span><br><span class="line">我希望专门训练自己听懂长面试问题的能力。</span><br><span class="line"></span><br><span class="line">训练规则：</span><br><span class="line"><span class="bullet">1.</span> 每次只提出一道比较长的技术面试题。</span><br><span class="line"><span class="bullet">2.</span> 每道题包含 2～4 个相关考点。</span><br><span class="line"><span class="bullet">3.</span> 问题需要符合真实面试中的自然口语表达。</span><br><span class="line"><span class="bullet">4.</span> 提问后停止，不要提示关键词或给出答案。</span><br><span class="line"><span class="bullet">5.</span> 我会复述核心考点，并提取 3～5 个关键词。</span><br><span class="line"><span class="bullet">6.</span> 你需要判断我的提取是否准确，指出遗漏的部分。</span><br><span class="line"><span class="bullet">7.</span> 难度逐渐提高。</span><br><span class="line"></span><br><span class="line">优先围绕 Java 后端、Agent、RAG、MCP、</span><br><span class="line">上下文工程和项目场景进行提问。</span><br><span class="line"></span><br><span class="line">现在开始第一题。</span><br></pre></td></tr></table></figure>
+<p>如果使用语音模式，可以要求 AI 一次性把问题读出来，不在屏幕上提前查看完整文本。</p>
+<p>这一步非常重要，因为只看文字拆题和实际听题有明显差别。真实面试中，我们通常无法反复阅读问题。</p>
+<h3 id="6-2-第二阶段：根据关键词还原完整回答">6.2 第二阶段：根据关键词还原完整回答</h3>
+<p>这一阶段开始训练表达能力。</p>
+<p>可以使用下面的提示词：</p>
+<p><strong>提示词二：关键词还原训练</strong></p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br></pre></td><td class="code"><pre><span class="line">你是一名技术面试教练。</span><br><span class="line"></span><br><span class="line">我会向你提供一道面试题，以及自己提取的关键词。</span><br><span class="line"></span><br><span class="line">请按照以下流程训练：</span><br><span class="line"></span><br><span class="line"><span class="bullet">1.</span> 先判断我提取的关键词是否覆盖核心考点。</span><br><span class="line"><span class="bullet">2.</span> 如果有遗漏，只提示遗漏方向，不直接给完整答案。</span><br><span class="line"><span class="bullet">3.</span> 让我根据关键词进行 30～60 秒口语回答。</span><br><span class="line"><span class="bullet">4.</span> 回答结束后，从技术准确性、逻辑结构、</span><br><span class="line">   考点覆盖和表达简洁性四个维度评分。</span><br><span class="line"><span class="bullet">5.</span> 指出冗余表达和关键遗漏。</span><br><span class="line"><span class="bullet">6.</span> 最后给出一份适合口头表达的参考答案。</span><br><span class="line"></span><br><span class="line">注意：</span><br><span class="line">不要使用过于书面化的语言。</span><br><span class="line">不要把参考答案写成长篇技术文档。</span><br><span class="line">不要把未经我确认的项目经历当成真实经历。</span><br></pre></td></tr></table></figure>
+<p>例如，我们输入：</p>
+<ul>
+<li>面试题：Agent 长任务中断如何恢复？</li>
+<li>关键词：异步、Checkpoint、幂等。</li>
+</ul>
+<p>接着尝试脱离文字提示，自己组织答案。</p>
+<p>这相当于训练从知识关键词到自然语言表达的转换能力。</p>
+<h3 id="6-3-第三阶段：连续追问和压力模拟">6.3 第三阶段：连续追问和压力模拟</h3>
+<p>真实面试中，面试官往往不会在回答结束后直接进入下一题，而是顺着回答追问。</p>
+<p>例如我们回答：</p>
+<blockquote>
+<p>可以通过 LangGraph 的 Checkpointer 保存执行状态。</p>
+</blockquote>
+<p>面试官可能继续问：</p>
+<blockquote>
+<p>如果工具已经执行成功，但是 Checkpoint 没保存成功，会出现什么问题？</p>
+</blockquote>
+<p>如果只背第一道题的标准答案，就很容易卡住。</p>
+<p>因此，第三阶段需要加入连续追问。</p>
+<p><strong>提示词三：模拟真实技术面试</strong></p>
+<figure class="highlight markdown"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br><span class="line">24</span><br></pre></td><td class="code"><pre><span class="line">你是一名有实际工程经验的技术面试官。</span><br><span class="line"></span><br><span class="line">请模拟 Java 后端与 AI Agent 开发岗位的技术二面。</span><br><span class="line"></span><br><span class="line">要求：</span><br><span class="line"><span class="bullet">1.</span> 每次只问一道题。</span><br><span class="line"><span class="bullet">2.</span> 问题可以包含多个相关子问题。</span><br><span class="line"><span class="bullet">3.</span> 不要提前拆解题目。</span><br><span class="line"><span class="bullet">4.</span> 等我完整回答后再继续。</span><br><span class="line"><span class="bullet">5.</span> 根据我的回答追问技术细节和设计取舍。</span><br><span class="line"><span class="bullet">6.</span> 如果我回答模糊，要求我给出具体案例。</span><br><span class="line"><span class="bullet">7.</span> 如果我回答错误，先通过追问让我意识到问题。</span><br><span class="line"><span class="bullet">8.</span> 每完成一组追问，再给出评价和改进建议。</span><br><span class="line"></span><br><span class="line">重点考察：</span><br><span class="line">项目理解、技术原理、架构设计、</span><br><span class="line">工程实践、问题定位和技术选型。</span><br><span class="line"></span><br><span class="line">评价时重点指出：</span><br><span class="line">哪些问题没有回答到、</span><br><span class="line">哪些部分缺少技术依据、</span><br><span class="line">哪些表达可以更加简洁。</span><br><span class="line"></span><br><span class="line">现在开始模拟面试。</span><br></pre></td></tr></table></figure>
+<p>这一阶段建议尽量用语音练习，因为我们的目标是适应真实面试的听觉输入和即时表达。</p>
+<h2 id="七、最后，别把面试准备变成背诵比赛">七、最后，别把面试准备变成背诵比赛</h2>
+<p>回过头来看，我们经常花大量时间整理八股、记录面试题、生成标准答案，却很少专门训练听题和口头表达。</p>
+<p>尤其是使用 AI 学习时，很容易出现一种情况：AI 帮我们整理了一份逻辑清晰的答案，我们读完觉得很有道理，就认为自己已经掌握了。</p>
+<p>但能够理解一份答案，和能够在面试现场独立组织出这份答案，是两种不同的能力。</p>
+<p>所以，我更推荐把面试准备分为三个环节：</p>
+<p><strong>知识积累，让自己有内容可讲；</strong></p>
+<p><strong>问题拆解，让自己知道应该讲什么；</strong></p>
+<p><strong>表达训练，让自己能够在有限时间内讲清楚。</strong></p>
+<p>以后遇到很长的面试问题，可以先尝试提取三个关键词，判断它属于哪种题型，再用一句话交代自己的回答结构。</p>
+<p>如果问题包含多个相互关联的考点，就将它们合并成一条技术主线。如果确实存在理解不清楚的地方，也可以主动向面试官确认。</p>
+<p>我们最终希望形成的能力，是听完一个问题，就能够迅速判断它在考什么，知道从哪里开始回答，以及哪些技术细节值得进一步展开。</p>
+<p><strong>好的面试表达，来自扎实的理解、清晰的结构，以及一次次脱离答案的真实练习。</strong></p>
+</article></div><div class="post-after"><div class="post-copyright"><div class="post-copyright__title"><span class="post-copyright-info"><h>面试官的问题太长，记不住怎么更好回答</h></span></div><div class="post-copyright-m"><div class="post-copyright-m-info"><div class="post-copyright-a"><h>作者</h><div class="post-copyright-cc-info"><h>chagumu's blog</h></div></div><div class="post-copyright-c"><h>发布于</h><div class="post-copyright-cc-info"><h>2026-11-20</h></div></div><div class="post-copyright-u"><h>更新于</h><div class="post-copyright-cc-info"><h>2026-11-20</h></div></div><div class="post-copyright-c"><h>许可协议</h><div class="post-copyright-cc-info"><a class="icon" rel="noopener" target="_blank" title="Creative Commons" href="https://creativecommons.org/"><i class="fab fa-creative-commons"></i></a><a rel="noopener" target="_blank" title="CC BY-NC-SA 4.0" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></div></div></div></div></div><div class="tag_share"><div class="post-meta__tag-list"></div></div><nav class="minimal-post-navigation" id="pagination" aria-label="文章上下篇导航"><a class="minimal-post-nav__link" href="/posts/6f806656.html" rel="prev"><span class="minimal-post-nav__label">← 上一篇</span><span class="minimal-post-nav__title">AI 产业的价值究竟从哪里来，可能往哪去</span></a><a class="minimal-post-nav__link minimal-post-nav__link--next" href="/posts/7a5ed37e.html" rel="next"><span class="minimal-post-nav__label">下一篇 →</span><span class="minimal-post-nav__title">个人写代码快了，团队交付为什么还是慢？</span></a></nav><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div id="twikoo-wrap"></div></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><svg class="meta_icon" style="width:22px;height:22px;position:relative;top:5px"><use xlink:href="#icon-mulu1"></use></svg><span style="font-weight:bold">目录</span><span class="toc-percentage"></span></div><div class="toc-content is-expand"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9D%A2%E8%AF%95%E5%AE%98%E7%9A%84%E9%97%AE%E9%A2%98%E4%B8%80%E9%95%BF%EF%BC%8C%E6%88%91%E4%BB%AC%E5%B0%B1%E5%AE%B9%E6%98%93%E5%8D%A1%E4%BD%8F"><span class="toc-text">一、为什么面试官的问题一长，我们就容易卡住</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#1-1-%E5%B7%A5%E4%BD%9C%E8%AE%B0%E5%BF%86%E9%9C%80%E8%A6%81%E5%90%8C%E6%97%B6%E5%A4%84%E7%90%86%E5%A4%AA%E5%A4%9A%E4%BF%A1%E6%81%AF"><span class="toc-text">1.1 工作记忆需要同时处理太多信息</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#1-2-%E9%9D%A2%E8%AF%95%E5%AE%98%E7%BB%8F%E5%B8%B8%E6%8A%8A%E5%A4%9A%E4%B8%AA%E8%80%83%E7%82%B9%E6%94%BE%E8%BF%9B%E4%B8%80%E4%B8%AA%E9%97%AE%E9%A2%98"><span class="toc-text">1.2 面试官经常把多个考点放进一个问题</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E7%AC%AC%E4%B8%80%E6%AD%A5%EF%BC%9A%E5%90%AC%E9%A2%98%E6%97%B6%E6%8F%90%E5%8F%96%E5%85%B3%E9%94%AE%E8%AF%8D%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%AE%B0%E5%AE%8C%E6%95%B4%E5%8F%A5%E5%AD%90"><span class="toc-text">二、第一步：听题时提取关键词，而不是记完整句子</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#2-1-%E5%90%AC%E9%A2%98%E6%97%B6%E5%8F%AA%E9%9C%80%E8%A6%81%E5%81%9A%E4%B8%A4%E6%AC%A1%E5%88%A4%E6%96%AD"><span class="toc-text">2.1 听题时只需要做两次判断</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#2-2-%E5%AE%9E%E6%93%8D%E7%BB%83%E4%B9%A0%E4%B8%80%EF%BC%9A30-%E7%A7%92%E6%8B%86%E8%A7%A3%E9%95%BF%E9%97%AE%E9%A2%98"><span class="toc-text">2.2 实操练习一：30 秒拆解长问题</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E7%AC%AC%E4%BA%8C%E6%AD%A5%EF%BC%9A%E5%BB%BA%E7%AB%8B%E5%9B%9B%E7%A7%8D%E9%80%9A%E7%94%A8%E5%9B%9E%E7%AD%94%E6%A1%86%E6%9E%B6"><span class="toc-text">三、第二步：建立四种通用回答框架</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#3-1-%E6%8A%80%E6%9C%AF%E5%8E%9F%E7%90%86%E9%A2%98"><span class="toc-text">3.1 技术原理题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-2-%E6%8A%80%E6%9C%AF%E6%96%B9%E6%A1%88%E9%A2%98"><span class="toc-text">3.2 技术方案题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-3-%E5%9C%BA%E6%99%AF%E5%A4%84%E7%90%86%E9%A2%98"><span class="toc-text">3.3 场景处理题</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#3-4-%E6%96%B9%E6%A1%88%E6%AF%94%E8%BE%83%E9%A2%98"><span class="toc-text">3.4 方案比较题</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E7%AC%AC%E4%B8%89%E6%AD%A5%EF%BC%9A%E9%9D%A2%E5%AF%B9%E5%8C%85%E5%90%AB%E5%A4%9A%E4%B8%AA%E8%80%83%E7%82%B9%E7%9A%84%E9%95%BF%E9%97%AE%E9%A2%98%EF%BC%8C%E5%AD%A6%E4%BC%9A%E5%90%88%E5%B9%B6%E5%9B%9E%E7%AD%94"><span class="toc-text">四、第三步：面对包含多个考点的长问题，学会合并回答</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E7%AC%AC%E5%9B%9B%E6%AD%A5%EF%BC%9A%E7%8E%B0%E5%9C%BA%E6%B2%A1%E5%90%AC%E6%B8%85%EF%BC%8C%E6%80%8E%E4%B9%88%E5%90%91%E9%9D%A2%E8%AF%95%E5%AE%98%E7%A1%AE%E8%AE%A4"><span class="toc-text">五、第四步：现场没听清，怎么向面试官确认</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#5-1-%E5%B7%B2%E7%BB%8F%E6%8A%93%E4%BD%8F%E4%B8%BB%E9%A2%98%EF%BC%8C%E4%BD%86%E4%B8%8D%E7%A1%AE%E5%AE%9A%E9%87%8D%E7%82%B9"><span class="toc-text">5.1 已经抓住主题，但不确定重点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-2-%E8%AE%B0%E4%BD%8F%E4%BA%86%E5%89%8D%E5%8D%8A%E6%AE%B5%EF%BC%8C%E5%BF%98%E8%AE%B0%E5%90%8E%E5%8D%8A%E6%AE%B5"><span class="toc-text">5.2 记住了前半段，忘记后半段</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#5-3-%E6%9F%90%E4%B8%AA%E4%B8%93%E4%B8%9A%E6%9C%AF%E8%AF%AD%E6%B2%A1%E6%9C%89%E5%90%AC%E6%B8%85"><span class="toc-text">5.3 某个专业术语没有听清</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E7%AC%AC%E4%BA%94%E6%AD%A5%EF%BC%9A%E5%80%9F%E5%8A%A9-AI-%E5%81%9A%E4%B8%80%E5%A5%97%E7%9C%9F%E6%AD%A3%E8%83%BD%E7%94%A8%E7%9A%84%E9%9D%A2%E8%AF%95%E8%AE%AD%E7%BB%83"><span class="toc-text">六、第五步：借助 AI 做一套真正能用的面试训练</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#6-1-%E7%AC%AC%E4%B8%80%E9%98%B6%E6%AE%B5%EF%BC%9A%E5%8F%AA%E7%BB%83%E5%90%AC%E9%A2%98%E5%92%8C%E6%8F%90%E5%8F%96%E8%80%83%E7%82%B9"><span class="toc-text">6.1 第一阶段：只练听题和提取考点</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-2-%E7%AC%AC%E4%BA%8C%E9%98%B6%E6%AE%B5%EF%BC%9A%E6%A0%B9%E6%8D%AE%E5%85%B3%E9%94%AE%E8%AF%8D%E8%BF%98%E5%8E%9F%E5%AE%8C%E6%95%B4%E5%9B%9E%E7%AD%94"><span class="toc-text">6.2 第二阶段：根据关键词还原完整回答</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#6-3-%E7%AC%AC%E4%B8%89%E9%98%B6%E6%AE%B5%EF%BC%9A%E8%BF%9E%E7%BB%AD%E8%BF%BD%E9%97%AE%E5%92%8C%E5%8E%8B%E5%8A%9B%E6%A8%A1%E6%8B%9F"><span class="toc-text">6.3 第三阶段：连续追问和压力模拟</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E6%9C%80%E5%90%8E%EF%BC%8C%E5%88%AB%E6%8A%8A%E9%9D%A2%E8%AF%95%E5%87%86%E5%A4%87%E5%8F%98%E6%88%90%E8%83%8C%E8%AF%B5%E6%AF%94%E8%B5%9B"><span class="toc-text">七、最后，别把面试准备变成背诵比赛</span></a></li></ol></div></div></div></div></div></main><footer id="footer" style="background-color: transparent;"><div id="footer-wrap"><div class="minimal-footer"><div class="minimal-footer__identity"><span>© 2022–2026 chagumu's blog</span><span>总是学习，总在进步。</span></div><nav class="minimal-footer__links" aria-label="页脚导航"><a href="https://github.com/chagumu01" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/friends/">友链</a><a href="/box/gallery/">画廊</a><a href="/comments/">留言</a></nav></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button></div><div id="rightside-config-show"><a id="contact-github" href="https://github.com/chagumu01" target="_blank" rel="noopener noreferrer" title="GitHub：chagumu01" aria-label="访问我的 GitHub：chagumu01"><i class="fab fa-github" aria-hidden="true"></i></a><a id="contact-bilibili" href="https://space.bilibili.com/3546706109008142?spm_id_from=333.1007.0.0" target="_blank" rel="noopener noreferrer" title="哔哩哔哩：我的 B 站空间" aria-label="访问我的 B 站空间"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align: middle"><path d="m7 3 3 3m7-3-3 3"></path><rect x="3" y="6" width="18" height="14" rx="4"></rect><path d="M8 11v3m8-3v3m-7 3h6"></path></svg></a><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><i class="fas fa-arrow-up"></i><span id="percent">0<span>%</span></span></button><button id="go-down" type="button" title="直达底部" onclick="btf.scrollToDest(document.body.scrollHeight, 500)"><i class="fas fa-arrow-down"></i></button></div></div><div id="local-search"><div class="search-dialog"><nav class="search-nav"><span class="search-dialog-title">搜索</span><span id="loading-status"></span><button class="search-close-button"><i class="fas fa-times"></i></button></nav><div class="is-center" id="loading-database"><i class="fas fa-spinner fa-pulse"></i><span>  数据库加载中</span></div><div class="search-wrap"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div><hr/><div id="local-search-results"></div></div></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/vendor/fancybox/fancybox.umd.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>(()=>{
+  const init = () => {
+    twikoo.init(Object.assign({
+      el: '#twikoo-wrap',
+      envId: 'https://comment-rose-theta.vercel.app/',
+      region: '',
+      onCommentLoaded: function () {
+        btf.loadLightbox(document.querySelectorAll('#twikoo .tk-content img:not(.tk-owo-emotion)'))
+      }
+    }, null))
+  }
+
+  const getCount = () => {
+    const countELement = document.getElementById('twikoo-count')
+    if(!countELement) return
+    twikoo.getCommentsCount({
+      envId: 'https://comment-rose-theta.vercel.app/',
+      region: '',
+      urls: [window.location.pathname],
+      includeReply: false
+    }).then(function (res) {
+      countELement.innerText = res[0].count
+    }).catch(function (err) {
+      console.error(err);
+    });
+  }
+
+  const runFn = () => {
+    init()
+    GLOBAL_CONFIG_SITE.isPost && getCount()
+  }
+
+  const loadTwikoo = () => {
+    if (typeof twikoo === 'object') {
+      setTimeout(runFn,0)
+      return
+    } 
+    getScript('https://cdn.jsdelivr.net/npm/twikoo@1.6.8/dist/twikoo.all.min.js').then(runFn)
+  }
+
+  if ('Twikoo' === 'Twikoo' || !false) {
+    if (false) btf.loadComment(document.getElementById('twikoo-wrap'), loadTwikoo)
+    else loadTwikoo()
+  } else {
+    window.loadOtherComment = () => {
+      loadTwikoo()
+    }
+  }
+})()</script></div><script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.3/jquery.min.js"></script><script async src="https://cdn.bootcdn.net/ajax/libs/clipboard.js/2.0.11/clipboard.min.js"></script><script async src="//npm.elemecdn.com/pace-js@1.2.4/pace.min.js"></script><script async src="//at.alicdn.com/t/c/font_3586335_hsivh70x0fm.js"></script><script async src="//at.alicdn.com/t/c/font_3636804_gr02jmjr3y9.js"></script><script async src="//at.alicdn.com/t/c/font_3612150_kfv55xn3u2g.js"></script><script defer src="/js/minimal.js"></script><script defer src="/js/home-dashboard.js?v=20261117-2"></script><script defer src="/js/writing-calendar.js?v=20261014-1"></script><script>document.querySelectorAll('a[href*="travellings.cn"]').forEach(function(a){a.target="_blank";a.rel="noopener noreferrer";a.title="开往-友链接力"})</script><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aplayer/1.10.1/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdnjs.cloudflare.com/ajax/libs/aplayer/1.10.1/APlayer.min.js"></script><script src="/vendor/meting/Meting.min.js"></script><script src="https://lib.baomitu.com/pjax/0.2.8/pjax.min.js"></script><script>let pjaxSelectors = ["head > title","#config-diff","#body-wrap","#rightside-config-hide","#rightside-config-show","#web_bg",".js-pjax","#bibi","body > title","#app","#tag-echarts","#posts-echart","#categories-echarts"]
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener scroll 
+  window.tocScrollFn && window.removeEventListener('scroll', window.tocScrollFn)
+  window.scrollCollect && window.removeEventListener('scroll', scrollCollect)
+
+  typeof preloader === 'object' && preloader.initLoading()
+  document.getElementById('rightside').style.cssText = "opacity: ''; transform: ''"
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+  typeof disqusjs === 'object' && disqusjs.destroy()
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+
+  typeof preloader === 'object' && preloader.endLoading()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div><!-- hexo injector body_end start --><div class="js-pjax"><script async="async">var arr = document.getElementsByClassName('recent-post-item');
+for(var i = 0;i<arr.length;i++){
+    arr[i].classList.add('wow');
+    arr[i].classList.add('animate__zoomIn');
+    arr[i].setAttribute('data-wow-duration', '2s');
+    arr[i].setAttribute('data-wow-delay', '200ms');
+    arr[i].setAttribute('data-wow-offset', '30');
+    arr[i].setAttribute('data-wow-iteration', '1');
+  }</script><script async="async">var arr = document.getElementsByClassName('card-widget');
+for(var i = 0;i<arr.length;i++){
+    arr[i].classList.add('wow');
+    arr[i].classList.add('animate__zoomIn');
+    arr[i].setAttribute('data-wow-duration', '2s');
+    arr[i].setAttribute('data-wow-delay', '200ms');
+    arr[i].setAttribute('data-wow-offset', '30');
+    arr[i].setAttribute('data-wow-iteration', '1');
+  }</script></div><script defer src="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/wow.min.js"></script><script defer src="https://npm.elemecdn.com/hexo-butterfly-wowjs/lib/wow_init.js"></script><script data-pjax src="https://npm.elemecdn.com/hexo-filter-gitcalendar/lib/gitcalendar.js"></script><script data-pjax>
+  function gitcalendar_injector_config(){
+      var parent_div_git = document.getElementById('gitZone');
+      var item_html = '<div class="recent-post-item" id="gitcalendarBar" style="width:100%;height:auto;padding:10px;"><style>#git_container{min-height: 320px}@media screen and (max-width:650px) {#git_container{min-height: 0px}}</style><div id="git_loading" style="width:10%;height:100%;margin:0 auto;display: block;"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 50 50" style="enable-background:new 0 0 50 50" xml:space="preserve"><path fill="#d0d0d0" d="M25.251,6.461c-10.318,0-18.683,8.365-18.683,18.683h4.068c0-8.071,6.543-14.615,14.615-14.615V6.461z" transform="rotate(275.098 25 25)"><animatetransform attributeType="xml" attributeName="transform" type="rotate" from="0 25 25" to="360 25 25" dur="0.6s" repeatCount="indefinite"></animatetransform></path></svg><style>#git_container{display: none;}</style></div><div id="git_container"></div></div>';
+      parent_div_git.insertAdjacentHTML("afterbegin",item_html)
+      console.log('已挂载gitcalendar')
+      }
+
+    if( document.getElementById('gitZone') && (location.pathname ==='/site/census/'|| '/site/census/' ==='all')){
+        gitcalendar_injector_config()
+        GitCalendarInit("/api?chagumu01",['#d9e0df', '#c6e0dc', '#a8dcd4', '#9adcd2', '#89ded1', '#77e0d0', '#5fdecb', '#47dcc6', '#39dcc3', '#1fdabe', '#00dab9'],'chagumu01')
+    }
+  </script><!-- hexo injector body_end end --></body></html>
