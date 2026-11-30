@@ -113,7 +113,11 @@ block content
         article.minimal-article
           .minimal-article__meta
             time(datetime=date_xml(article.date))= date(article.date, 'YYYY-MM-DD')
-            if article.categories.length
+            if article.tags.length
+              each tag in article.tags.data
+                span ·
+                a(href=url_for(tag.path))= tag.name
+            else if article.categories.length
               span ·
               a(href=url_for(article.categories.data[0].path))= article.categories.data[0].name
             if article.sticky > 0 || article.top
